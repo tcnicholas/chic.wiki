@@ -1,0 +1,1 @@
+The majority of structural coarse-graining routines are handled by the `Structure` class.
