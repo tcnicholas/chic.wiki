@@ -1,0 +1,1 @@
+The Coarse-graining Hybrid and Inorganic Crystals (CHIC) Python package is written to (mostly) automate the coarse-graining of crystal structures to their fundamental building units.
